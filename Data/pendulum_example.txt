@@ -1,0 +1,16 @@
+# Simulated pendulum measurements for the PHYS 2222 example project
+# length: measured with a meter stick from the pivot to the point where the string is tied to the bob (m)
+# time_10: time for 10 full swings, from a hand-held stopwatch (s)
+# sigma_time_10: estimated uncertainty of time_10 (s)
+# length  time_10  sigma_time_10
+0.20  9.54  0.10
+0.30  11.44  0.10
+0.40  13.01  0.10
+0.50  14.33  0.10
+0.60  16.00  0.10
+0.70  17.05  0.10
+0.80  18.22  0.10
+0.90  19.22  0.10
+1.00  20.27  0.10
+1.10  21.19  0.10
+1.20  22.22  0.10

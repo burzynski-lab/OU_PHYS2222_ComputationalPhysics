@@ -2,6 +2,21 @@
 __pycache__/
 .venv/
 .DS_Store
-# Solutions are kept in a separate private repository.
-Solutions/
+# Solutions live in Solutions/ in the private repo only.
+# tools/release.py refuses to publish anything there or named *_solution*.
 *_solution*.ipynb
+!Solutions/**
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# pixi environments (the manifest pixi.toml and pixi.lock are committed)
+.pixi/
+
+# slide decks made with pixi run slides
+*.slides.html

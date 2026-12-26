@@ -17,11 +17,17 @@ You can also open any notebook by hand. In Colab, choose **File → Open noteboo
 
 ## Lecture notebooks
 
-Each class has its own notebook, which you fill in during class. Submit the week's Monday and Wednesday notebooks on Canvas by 11:59 pm on Friday. New notebooks appear here as the semester goes on.
+Each class has its own notebook. We fill in its empty code cells together in class, and a **Solution** drop-down under each one shows a worked answer. Class notebooks are not handed in. New notebooks appear here as the semester goes on.
+
+### 1. Python foundations
 
 | # | Topic | Class | |
 |---|-------|-------|---|
-| 01 | [Jupyter, Colab, Markdown & LaTeX](LectureNotes/01_Jupyter_and_Colab.ipynb) | Wed Jan 20 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/burzynski-lab/OU_PHYS2222_ComputationalPhysics/blob/main/LectureNotes/01_Jupyter_and_Colab.ipynb) |
+| 01 | [Getting started: notebooks, variables, types and arithmetic](LectureNotes/01_Getting_Started.ipynb) | Wed Jan 20 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/burzynski-lab/OU_PHYS2222_ComputationalPhysics/blob/main/LectureNotes/01_Getting_Started.ipynb) |
+
+## Homework
+
+There is one programming homework for each course module, due at 11:59 pm on the Friday listed. Each one is a notebook of short problems with empty cells to fill in. Homework appears here when it is assigned.
 
 ## Projects
 
