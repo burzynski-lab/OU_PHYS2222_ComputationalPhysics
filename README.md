@@ -1,6 +1,6 @@
 # PHYS 2222: Computational Physics, Spring 2027
 
-University of Oklahoma · Dr. Jackson Burzynski · [burzynski@ou.edu](mailto:burzynski@ou.edu)
+University of Oklahoma · Prof. Jackson Burzynski · [burzynski@ou.edu](mailto:burzynski@ou.edu)
 
 Course materials for PHYS 2222. The syllabus and grades are on [Canvas](https://canvas.ou.edu). Notebooks, data, and project descriptions are here.
 
@@ -17,7 +17,7 @@ You can also open any notebook by hand. In Colab, choose **File → Open noteboo
 
 ## Lecture notebooks
 
-Each class has its own notebook. We fill in its empty code cells together in class, and a **Solution** drop-down under each one shows a worked answer. Class notebooks are not handed in. New notebooks appear here as the semester goes on.
+Each class has its own notebook of worked examples that we run together in class. The practice problems at the end have empty cells for you to fill in, and a **Solution** drop-down under each one shows a worked answer. Class notebooks are not handed in. New notebooks appear here as the semester goes on.
 
 ### 1. Python foundations
 
