@@ -1,4 +1,4 @@
 # Homework
 
-Six programming assignments, one for each course module. Each homework is a notebook of short problems with empty cells to fill in. Homework is due at 11:59 pm on the Friday listed, on Canvas.
+Ten short weekly homeworks, each a guided notebook of about three problems, due Sundays at 11:59 pm on Canvas. There is no homework in the weeks a project is due or during spring break.
 

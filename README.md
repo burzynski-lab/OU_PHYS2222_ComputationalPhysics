@@ -27,7 +27,7 @@ Each class has its own notebook. We fill in its empty code cells together in cla
 
 ## Homework
 
-There is one programming homework for each course module, due at 11:59 pm on the Friday listed. Each one is a notebook of short problems with empty cells to fill in. Homework appears here when it is assigned.
+There are ten short weekly homeworks, each a guided notebook of about three problems with empty cells to fill in, due on Canvas on Sundays at 11:59 pm. There is no homework in the weeks a project is due or during spring break. Homework appears here when it is assigned.
 
 ## Projects
 

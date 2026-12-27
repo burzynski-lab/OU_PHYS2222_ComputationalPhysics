@@ -20,3 +20,4 @@ __pycache__/
 
 # slide decks made with pixi run slides
 *.slides.html
+decay.png
